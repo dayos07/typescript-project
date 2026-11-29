@@ -16,6 +16,6 @@ A RESTful Task Manager API built with TypeScript, Node.js, and Express. It uses 
 
 1. Clone the repository:
    ```bash
-   git clone <YOUR_GITHUB_REPO_URL>
+   git clone https://github.com/dayos07/typescript-project.git
    cd typescript-project
    ```
